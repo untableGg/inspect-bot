@@ -1,7 +1,7 @@
 import subprocess #tafsiran: keur ngajalankeun file bot sejen
 import sys #tafsiran: nyokot python nu keur dipake di Render
 
-bots = ["inspect.py", "word.py"] #tafsiran: dua bot nu dijalankeun
+bots = ["inspect_bot.py", "word.py"] #tafsiran: dua bot nu dijalankeun
 
 proses = [] #tafsiran: tempat nyimpen bot nu jalan
 
