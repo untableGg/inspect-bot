@@ -11,9 +11,9 @@ from fpdf import FPDF
 from dotenv import load_dotenv
 
 load_dotenv()
-TOKEN = os.getenv("BOT_KEN")
+TOKEN = os.getenv("BOTKEN")
 if not TOKEN:
-    raise ValueError("BOT_KEN tidak ada di .env!")
+    raise ValueError("BOTKEN tidak ada di .env!")
 
 TMP = "/data/data/com.termux/files/usr/tmp"
 os.makedirs(TMP, exist_ok=True)
