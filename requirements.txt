@@ -8,3 +8,4 @@ beautifulsoup4
 pyTelegramBotAPI
 flask
 lxml
+python-docx
