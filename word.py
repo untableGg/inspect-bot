@@ -15,7 +15,7 @@ TOKEN = os.getenv("BOTKEN")
 if not TOKEN:
     raise ValueError("BOTKEN tidak ada di .env!")
 
-TMP = "/data/data/com.termux/files/usr/tmp"
+TMP = "tmp/wordbot"
 os.makedirs(TMP, exist_ok=True)
 
 user_photos = {}
