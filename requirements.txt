@@ -1,0 +1,10 @@
+python-telegram-bot==20.8
+fpdf2
+arabic-reshaper
+python-bidi==0.4.2
+six
+requests
+beautifulsoup4
+pyTelegramBotAPI
+flask
+lxml
