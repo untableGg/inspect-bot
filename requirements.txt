@@ -1,11 +1,10 @@
-python-docxn-docxn-telegram-bot==20.8
+python-docxn-docxn-docxn-docxn-telegram-bot==20.8
 fpdf2
 arabic-reshaper
 python-bidi==0.4.2
 six
 requests
 beautifulsoup4
-pyTelegramBotAPI
-flask
-lxml
+pyTelegramBotAPIpython-docx
+python-dotenv
 python-docx
